@@ -1,0 +1,112 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 200vh;
+    overflow-x: hidden;
+}
+
+.background {
+    background-image: url("../image/1.jpg");
+    background-size: cover;
+    background-position: 50% 50%;
+    height: 200vh;
+    font: 900 39rem '';
+    line-height: 130vh;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+
+.background::before {
+    content: '';
+    background-size: cover;
+    background-image: inherit;
+    background-position: 50% 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: -99;
+}
+
+h1 {
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    letter-spacing: 10px;
+    color: #fff;
+}
+
+h4 {
+    position: absolute;
+    text-align: center;
+    width: 60%;
+    letter-spacing: 15px;
+    color: #fff;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+h2 {
+    position: absolute;
+    letter-spacing: 2px;
+    top: 120vh;
+    width: 60%;
+    color: #fff;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 30px;
+    background-color: rgba(0, 0, 0, .3);
+    user-select: none;
+}
+
+.jinru {
+    position: absolute;
+    text-align: center;
+    width: 60%;
+    letter-spacing: 15px;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    background-color: rgba(0, 0, 0, .3);
+    top: 170vh;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+h2.text span {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+h2.text span.active {
+    animation: smoke 4s linear forwards;
+    transform-origin: bottom;
+}
+
+
+@keyframes smoke {
+    0% {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateX(0) translateY(0) rotate(0deg) scale(1);
+    }
+
+    30% {
+        opacity: 0;
+        filter: blur(20px);
+        transform: translateX(300px) translateY(-300px) rotate(720deg) scale(4);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0) translateY(0) rotate(0deg) scale(1);
+
+    }
+}

@@ -1,0 +1,144 @@
+.title{
+    position: relative;
+    margin-top: 20px;
+    margin-left: 5px;
+}
+
+#List .Listcontent .right {
+    width: 910px;
+    margin-left: 14px;
+    margin-bottom: 90px;
+}
+
+#List .Listcontent .right .top div {
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+    padding-top: 20px;
+}
+
+#List .Listcontent .right h1 {
+    font-size: 15px;
+    line-height: 30px;
+    color: #0e895e;
+    font-weight: 700;
+}
+
+#List .Listcontent .right span {
+    font-size: 12px;
+    line-height: 24px;
+    color: #0880c1;
+}
+
+#List .Listcontent .right p {
+    font-size: 14px;
+    line-height: 28px;
+    color: #7f8083;
+    background-color: rgba(213, 249, 224, 0.3);
+}
+
+
+
+.fl {
+    float: left;
+}
+
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+
+.title div {
+    height: 90px;
+    font-size: 28px;
+    line-height: 38px;
+    color: #252525;
+}
+
+.Listcontent .left li {
+    height: 80px;
+    width: 260px;
+    background: #f2f2f2;
+    text-align:center;
+    margin-bottom: 2px;
+    line-height: 100px;
+    font-size: 14px;
+}
+
+
+html,
+body,
+div,
+span,
+h1,
+p,
+a,
+img,
+ul,
+li,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 12px;
+    font-weight: normal;
+    vertical-align: baseline;
+}
+
+ol,
+ul,
+li {
+    list-style: none;
+}
+
+img {
+    vertical-align: middle;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+    -webkit-backface-visibility: hidden;
+}
+
+
+body {
+    width: 100%;
+    line-height: 1;
+    -webkit-text-size-adjust: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    font-family: "Arial", "Microsoft YaHei", "黑体", "宋体", "微软雅黑", sans-serif;
+    background-color: #d8e3e6;
+}
+
+html {
+    overflow-y: scroll;
+    width: 100%;
+    font-family: "Arial", "Microsoft YaHei", "黑体", "宋体", "微软雅黑", sans-serif;
+}
+
+
+.clearfix:before,
+.clearfix:after {
+    content: " ";
+    display: inline-block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+}
+
+.Listcontent .left ul {
+    margin-bottom: 20px;
+}
+
+.Listcontent .left li a {
+    font-weight: 700;
+    text-align: center;
+}
+
+.Listcontent .left img {
+    width: 260px;
+    height: 260px;
+}
+
